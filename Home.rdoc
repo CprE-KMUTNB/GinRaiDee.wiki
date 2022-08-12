@@ -208,9 +208,89 @@ Software Tools and Library
 
 1) เข้าไปที่หน้าเว็บ developer.android แล้วคลิก Download
 
+https://user-images.githubusercontent.com/110655480/184394689-abc73870-31fb-4126-a8da-b8db993cac4c.jpg
 
+2) จากนั้นติดตั้งให้เรียบร้อยแล้วจะได้หน้าตาแบบนี้มา
 
+https://user-images.githubusercontent.com/110655480/184394874-540ed436-d4e4-435d-9aca-42c306faedc1.jpg
 
+3) คลิกที่ Customize แล้วต่อด้วย All settings
 
+https://user-images.githubusercontent.com/110655480/184394928-65838fb9-37cf-4c95-9ab6-4f30eb5195ad.jpg
 
+4) ไปที่ Appearance & Behavior > System Settings > Android SDK จากนั้นให้ติดตั้งระบบปฏิบัติการ Android ที่ต้องการ และเครื่องมือตามนี้โดยเลือก check box แล้วคลิก Apply
+
+https://user-images.githubusercontent.com/110655480/184394983-e0f21e89-de5e-4d98-a9c0-e20f1e103026.jpg
+
+5) เมื่อติดตั้งเครื่องมือแล้วให้ย้อนกลับมาหน้าแรกแล้วคลิกตามรูป
+
+https://user-images.githubusercontent.com/110655480/184395027-4e52038b-3ffa-4a38-93ec-938450eb6e13.jpg
+
+6) จากนั้นคลิกที่ Create device
+
+https://user-images.githubusercontent.com/110655480/184395122-45c9e7e5-4a72-48f1-9dc4-aa8f5087643f.jpg
+
+7) เลือกรูปแบบที่ต้องการแล้วกด Next
+
+https://user-images.githubusercontent.com/110655480/184395157-7bfaf0bd-c833-4a15-b6c1-aab18774dcad.jpg
+
+8) เลือก version ของระบบปฏิบัติการที่ต้องการ
+
+https://user-images.githubusercontent.com/110655480/184395183-b2d957ac-1836-44ff-8ca5-fa06433ecec4.jpg
+
+9) จากนั้นให้ลองกดรัน emulator
+
+https://user-images.githubusercontent.com/110655480/184395209-9af70daa-94d2-4e57-bafd-a0d1c8e8c553.jpg
+
+10) ถ้าใช้ได้จะมีหน้าจอโทรศัพท์ขึ้นมาให้ใช้งาน
+
+https://user-images.githubusercontent.com/110655480/184395249-c0e34840-e683-478e-a022-c08676760358.jpg
+
+Database (MySQL)
+
+1) เปิดหน้าเว็บ MySQL ขึ้นมาแล้วคลิก “DOWNLOADS”
+
+https://user-images.githubusercontent.com/110655480/184395278-3657bb45-c503-4e7d-aca8-22e4516e37e4.jpg
+
+2) คลิกไปที่ “MySQL Community (GPL) Downloads »
+
+https://user-images.githubusercontent.com/110655480/184395296-8681daee-f56a-4d9f-ad67-86de44bdbf51.jpg
+
+3) คลิก “MySQL Installer for Windows”
+
+https://user-images.githubusercontent.com/110655480/184395346-c3e9787f-7753-4300-9a36-c93799e8b2ec.jpg
+
+4) Download และติดตั้งตัวล่าง
+
+https://user-images.githubusercontent.com/110655480/184395368-99897bd6-aa81-44a2-a0ad-26f8c53bd09c.jpg
+
+5) เลือก Developer Default แล้วคลิก Next
+
+https://user-images.githubusercontent.com/110655480/184395402-2985c553-fe65-4e72-9357-fb4d3a08d36f.jpg
+
+6) คลิก Next
+
+https://user-images.githubusercontent.com/110655480/184395428-9ac581fc-f2ed-45ab-ad6e-981e320d63b1.jpg
+
+7) คลิก Execute
+
+https://user-images.githubusercontent.com/110655480/184395464-54d154dc-0a37-4222-bf93-d5916d633914.jpg
+
+8) คลิก Next
+
+https://user-images.githubusercontent.com/110655480/184395484-4a67ec0a-3858-47b7-ba51-893b687b1906.jpg
+
+9) พร้อมใช้งาน MySQL
+
+https://user-images.githubusercontent.com/110655480/184395516-064c9a97-2cb2-4aa7-b7b5-28a5ab10a4f1.jpg
+
+ดาวน์โหลด และ ติดตั้ง Visual Studio Code
+
+1) เปิดหน้าเว็บ Visual Studio Code แล้วคลิก Download for Windows
+
+https://user-images.githubusercontent.com/110655480/184395842-9bf7341c-29f0-4afa-8a89-47397a8b37c7.jpg
+
+2) หลังจากดาวน์โหลดและติดตั้งโปรแกรมแล้วให้ทำการติดตั้ง extensions ที่ต้องใช้เพิ่ม
+
+https://user-images.githubusercontent.com/110655480/184395908-397c29f7-860c-4783-9a6e-daed1c876ae0.jpg
 
