@@ -30,94 +30,95 @@ Source Code depository หรือ Source Code Control
 
 7) เมื่อทำการเลือกรูปเสร็จแล้วกด Create account
 
-https://user-images.githubusercontent.com/110463038/184383883-64a99175-6b26-4533-bf99-f6258974a40b.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383883-64a99175-6b26-4533-bf99-f6258974a40b.png
 
 8) ไปดู code ที่ส่งไปให้ใน email ที่สมัครไว้เพื่อยืนยันตัวตน
 
-https://user-images.githubusercontent.com/110463038/184383899-f8fd0847-f6f8-42d1-b73c-bc0e53bf48b3.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383899-f8fd0847-f6f8-42d1-b73c-bc0e53bf48b3.png
 
 9) จำโค้ดที่ไปดูใน email แล้วนำไปกรอก
 
-https://user-images.githubusercontent.com/110463038/184383917-a86bc473-e2f7-4067-bfcf-e1e389100084.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383917-a86bc473-e2f7-4067-bfcf-e1e389100084.png
 
 10) เลือกข้อมูลอายุและบทบาท แล้วกด continue
 
-https://user-images.githubusercontent.com/110463038/184383943-0f88859d-1f16-4d79-be73-b79c1aac96a6.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383943-0f88859d-1f16-4d79-be73-b79c1aac96a6.png
 
 11) กด continue
 
-https://user-images.githubusercontent.com/110463038/184383951-7271c754-476d-442c-a851-04c874da042a.png
-https://user-images.githubusercontent.com/110463038/184383993-1d1736f9-fad4-4f0a-b4be-35be19e0f21c.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383951-7271c754-476d-442c-a851-04c874da042a.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383993-1d1736f9-fad4-4f0a-b4be-35be19e0f21c.png
 
 12) เลือก Continue for free
 
-https://user-images.githubusercontent.com/110463038/184384000-8008dc83-0205-422c-ba57-c8574ace8959.png
-https://user-images.githubusercontent.com/110463038/184385209-1f7bc1a9-a581-42e4-86ef-245c411c49f9.png
+.. image:: https://user-images.githubusercontent.com/110463038/184384000-8008dc83-0205-422c-ba57-c8574ace8959.png
+.. image:: https://user-images.githubusercontent.com/110463038/184385209-1f7bc1a9-a581-42e4-86ef-245c411c49f9.png
 
 13) ทำการสมัครเสร็จเรียบร้อย
 
-https://user-images.githubusercontent.com/110463038/184385660-01bac1e1-9daa-4be7-898b-0df7d24f48b6.png
+.. image:: https://user-images.githubusercontent.com/110463038/184385660-01bac1e1-9daa-4be7-898b-0df7d24f48b6.png
 
 
 
 การติดตั้ง Git
+-----
 
 1) ไปที่ https://git-scm.com/ แล้วกด Download 
 
-https://user-images.githubusercontent.com/110463038/184387140-4546e53b-c3e9-435d-88bb-726c50f316e7.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387140-4546e53b-c3e9-435d-88bb-726c50f316e7.png
 
 2) เลือกตามสเปคของอุปกรณ์ของเรา
 
-https://user-images.githubusercontent.com/110463038/184387153-b26ded7e-1abb-4b2d-bad1-1137a3e5e0c8.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387153-b26ded7e-1abb-4b2d-bad1-1137a3e5e0c8.png
 
 3) รอ Download แล้วทำการเปิดขึ้นมา
 
-https://user-images.githubusercontent.com/110463038/184387156-bcac0b9d-375d-4566-9062-4694022b3130.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387156-bcac0b9d-375d-4566-9062-4694022b3130.png
 
 4) กด Next
 
-https://user-images.githubusercontent.com/110463038/184387163-924b05ad-7966-484f-a0ec-d2c0f00f693c.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387163-924b05ad-7966-484f-a0ec-d2c0f00f693c.png
 
 5) เลือกตำแหน่งที่จะบันทึก แล้วกด Next
 
-https://user-images.githubusercontent.com/110463038/184387168-1093a306-3750-467a-8529-645eff3feaca.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387168-1093a306-3750-467a-8529-645eff3feaca.png
 
 6) กด Next 
 
-https://user-images.githubusercontent.com/110463038/184387171-58efb938-22df-4798-b804-51b7115f3891.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387171-58efb938-22df-4798-b804-51b7115f3891.png
 
 
 7) กด Next 
 
-https://user-images.githubusercontent.com/110463038/184387172-5de44f1f-5390-4105-84a4-019999537dea.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387172-5de44f1f-5390-4105-84a4-019999537dea.png
 
 8) เลือก Use Visual Studio Code as Git's default eiditor แล้วกด Next
 
-https://user-images.githubusercontent.com/110463038/184387175-1299aa5d-b60d-4e37-b052-5d9af9729988.png
-https://user-images.githubusercontent.com/110463038/184387176-504f7fcd-d8cb-40bd-8066-76568d91ba3e.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387175-1299aa5d-b60d-4e37-b052-5d9af9729988.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387176-504f7fcd-d8cb-40bd-8066-76568d91ba3e.png
 
 9) เลือกหัวข้อ Let Git decide แล้วกด Next
 
-https://user-images.githubusercontent.com/110463038/184387178-a3ff9c51-e69f-4da4-ab9b-f5cb0027d927.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387178-a3ff9c51-e69f-4da4-ab9b-f5cb0027d927.png
 
 10) กด Next ไปเรื่อยๆ 
 
-https://user-images.githubusercontent.com/110463038/184387182-089a9148-b92b-45f5-9421-79f1b1fa4503.png
-https://user-images.githubusercontent.com/110463038/184387185-f602fa3f-5daa-4d18-a7ad-86109c403d3b.png
-https://user-images.githubusercontent.com/110463038/184387190-f32de66b-1903-42d6-b084-ab541ef4295a.png
-https://user-images.githubusercontent.com/110463038/184387194-557b441c-afe6-4290-871d-f21844d8a734.png
-https://user-images.githubusercontent.com/110463038/184387195-3c4e4efd-d668-42da-a26f-4ddc65ecb48c.png
-https://user-images.githubusercontent.com/110463038/184387198-a66e92ed-7636-4893-ba99-221303df6457.png
-https://user-images.githubusercontent.com/110463038/184387200-7318034f-159f-4350-93e7-4da224261f9a.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387182-089a9148-b92b-45f5-9421-79f1b1fa4503.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387185-f602fa3f-5daa-4d18-a7ad-86109c403d3b.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387190-f32de66b-1903-42d6-b084-ab541ef4295a.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387194-557b441c-afe6-4290-871d-f21844d8a734.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387195-3c4e4efd-d668-42da-a26f-4ddc65ecb48c.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387198-a66e92ed-7636-4893-ba99-221303df6457.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387200-7318034f-159f-4350-93e7-4da224261f9a.png
 
 11) กด Install และรอ Download ให้เสร็จ จากนั้นกด Finish
 
-https://user-images.githubusercontent.com/110463038/184387205-4d101bb6-8540-47a3-8ea5-87c6cd053c62.png
-https://user-images.githubusercontent.com/110463038/184387207-db6f6fa3-3977-436e-b353-d7970a5d4eca.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387205-4d101bb6-8540-47a3-8ea5-87c6cd053c62.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387207-db6f6fa3-3977-436e-b353-d7970a5d4eca.png
 
 12) ทำการติดตั้งเสร็จเรียบร้อย
 
-https://user-images.githubusercontent.com/110463038/184387209-356d699c-a51b-4f93-9583-36548ab9652a.png
+.. image:: https://user-images.githubusercontent.com/110463038/184387209-356d699c-a51b-4f93-9583-36548ab9652a.png
 
 
 
@@ -125,70 +126,71 @@ Cloud for App Deployment
 ****
 
 สมัคร Heroku
-
+====
 1) คลิกที่ Sign up
 
-https://user-images.githubusercontent.com/110655480/184396479-d8c62fe7-a6c9-4236-9137-fe2df103648c.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184396479-d8c62fe7-a6c9-4236-9137-fe2df103648c.jpg
 
 2) กรอกข้อมูลให้หมด
 
-https://user-images.githubusercontent.com/110655480/184396485-e66f33f5-1937-47eb-9146-67ba6d30ca4d.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184396485-e66f33f5-1937-47eb-9146-67ba6d30ca4d.jpg
 
 3) เมื่อสมัครเสร็จก็จะแสดงหน้านี้ขึ้นมาให้พร้อมใช้งาน
 
-https://user-images.githubusercontent.com/110655480/184396494-275a4208-9dbb-410e-b20c-8b41f9eddc5e.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184396494-275a4208-9dbb-410e-b20c-8b41f9eddc5e.jpg
 
 
 
 Development Framework
-
+****
 ติดตั้ง flutter (frontend framework) 
-
+====
 1) เข้าไปที่หน้าเว็บของ flutter จากนั้นคลิกที่ Get started
 
-https://user-images.githubusercontent.com/110655480/184370265-cd1f2a3f-f07c-488f-b23e-6acdab539807.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370265-cd1f2a3f-f07c-488f-b23e-6acdab539807.jpg
 
 2) จากนั้นคลิกเลือกระบบปฏิบัติการที่เราใช้ซึ่งผมใช้ Windows
 
-https://user-images.githubusercontent.com/110655480/184370343-33454893-7fe7-46c3-b596-4bba50ea1054.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370343-33454893-7fe7-46c3-b596-4bba50ea1054.jpg
 
 3) จากนั้นให้ทำตามขั้นตอนตามที่ทางเว็บให้มา
 
-https://user-images.githubusercontent.com/110655480/184370380-2d2322a3-21b9-45a4-9ac3-ed056fcfdd8d.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370380-2d2322a3-21b9-45a4-9ac3-ed056fcfdd8d.jpg
 
 4) เมื่อทำตามขั้นตอนแล้วให้เปิด Command Prompt ขึ้นมาแล้วพิมพ์คำสั่ง flutter doctor เพื่อทำการเช็คว่าเครื่องเราพร้อมที่จะใช้งาน flutter แล้วหรือยัง จากรูปให้เราติดตั้ง program เพิ่มเติมตามที่เราจะใช้งานซึ่งผมจะใช้ทำ mobile application ก็ต้องติดตั้งพวก android tool ให้หมดในส่วนอื่นไม่ติดตั้งก็ไม่เป็นไร
 
-https://user-images.githubusercontent.com/110655480/184370472-d1cf3afd-d2fa-4d72-9cf5-3992ec15a9ca.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370472-d1cf3afd-d2fa-4d72-9cf5-3992ec15a9ca.jpg
 
 5) หลังจากติดตั้งเครื่องมือที่ต้องใช้หมดแล้วให้ลองสร้าง project flutter ขึ้นมาโดยไปที่ folder ที่เราจะสร้าง project 
 
-https://user-images.githubusercontent.com/110655480/184370519-d77538a9-04e2-4d57-af8b-efc29d455dd5.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370519-d77538a9-04e2-4d57-af8b-efc29d455dd5.jpg
 
 6) จากนั้นพิมพ์ cmd ตรง path ของ folder แล้ว enter
 
-https://user-images.githubusercontent.com/110655480/184370582-5f8571cf-4aab-43b4-afa0-45410e69de13.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370582-5f8571cf-4aab-43b4-afa0-45410e69de13.jpg
 
 7) จากนั้นให้พิมพ์ flutter create ตามด้วยชื่อ project ที่จะสร้างแล้ว enter
 
-https://user-images.githubusercontent.com/110655480/184370816-ed96a3d5-6249-43ed-961e-ee5210d3ccff.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370816-ed96a3d5-6249-43ed-961e-ee5210d3ccff.jpg
 
 8) ถ้าติดตั้งทุกอย่างถูกต้องเมื่อรันคำสั่งจะสร้าง project ขึ้นมาให้เราพร้อมพัฒนาในขั้นตอนถัดไป
 
-https://user-images.githubusercontent.com/110655480/184370860-bbe1ee7d-d85b-4068-a12b-972bd000fa7c.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370860-bbe1ee7d-d85b-4068-a12b-972bd000fa7c.jpg
 
 
 ติดตั้ง Django (backend framework)
-
+====
 1) พิมพ์คำสั่ง pip install Django==4.1  ลงไปใน Command prompt (ต้องเคยติดตั้ง python ไว้แล้ว)
 
-https://user-images.githubusercontent.com/110655480/184370958-64535328-e765-4e24-94da-10bc148674f9.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184370958-64535328-e765-4e24-94da-10bc148674f9.jpg
 
 2) ติดตั้งเสร็จ Command prompt จะแสดงข้อมูลขึ้นมา
 
-https://user-images.githubusercontent.com/110655480/184371100-cf475a0f-37c0-4ff9-b8d5-77a45c195ea5.jpg
+.. image:: https://user-images.githubusercontent.com/110655480/184371100-cf475a0f-37c0-4ff9-b8d5-77a45c195ea5.jpg
 
 3) หลังจากติดตั้งแล้วให้ลองสร้าง project django ขึ้นมาโดยไปที่ folder ที่เราจะสร้าง project 
 
+![image](https://user-images.githubusercontent.com/110463038/184429522-493bbc9a-7068-48cb-a4d9-e3abddf475e5.png)(https://user-images.githubusercontent.com/110463038/184429509-0d256938-6e4c-4176-bdf4-75b9888d7fd4.png)
 https://user-images.githubusercontent.com/110655480/184371148-2432935c-f1c9-4245-aa58-9c072314c742.jpg
 
 4) จากนั้นพิมพ์ cmd ตรง path ของ folder แล้ว enter
