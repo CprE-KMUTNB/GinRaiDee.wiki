@@ -1,6 +1,6 @@
 Source Code depository หรือ Source Code Control
 
-การสมัคร github
+การสมัคร Github
 
 1) ไปที่ https://github.com/  กด Sign up หรือพิมพ์ email ที่จะสมัครลงในกล่องข้อความสีขาว
 https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159-a784-d19f3523dfe0.png
@@ -45,6 +45,53 @@ https://user-images.githubusercontent.com/110463038/184385660-01bac1e1-9daa-4be7
 
 
 
+การติดตั้ง Git
+
+1) ไปที่ https://git-scm.com/ แล้วกด Download 
+https://user-images.githubusercontent.com/110463038/184387140-4546e53b-c3e9-435d-88bb-726c50f316e7.png
+
+2) เลือกตามสเปคของอุปกรณ์ของเรา
+https://user-images.githubusercontent.com/110463038/184387153-b26ded7e-1abb-4b2d-bad1-1137a3e5e0c8.png
+
+3) รอ Download แล้วทำการเปิดขึ้นมา
+https://user-images.githubusercontent.com/110463038/184387156-bcac0b9d-375d-4566-9062-4694022b3130.png
+
+
+3) กด Next
+https://user-images.githubusercontent.com/110463038/184387163-924b05ad-7966-484f-a0ec-d2c0f00f693c.png
+
+4) เลือกตำแหน่งที่จะบันทึก แล้วกด Next
+https://user-images.githubusercontent.com/110463038/184387168-1093a306-3750-467a-8529-645eff3feaca.png
+
+5) กด Next
+https://user-images.githubusercontent.com/110463038/184387171-58efb938-22df-4798-b804-51b7115f3891.png
+
+
+6) กด Next 
+https://user-images.githubusercontent.com/110463038/184387172-5de44f1f-5390-4105-84a4-019999537dea.png
+
+7) เลือก Default Eiditor แล้วกด Next
+https://user-images.githubusercontent.com/110463038/184387175-1299aa5d-b60d-4e37-b052-5d9af9729988.png
+https://user-images.githubusercontent.com/110463038/184387176-504f7fcd-d8cb-40bd-8066-76568d91ba3e.png
+
+8) กด Next
+https://user-images.githubusercontent.com/110463038/184387178-a3ff9c51-e69f-4da4-ab9b-f5cb0027d927.png
+
+9) กด Next ไปเรื่อยๆ 
+https://user-images.githubusercontent.com/110463038/184387182-089a9148-b92b-45f5-9421-79f1b1fa4503.png
+https://user-images.githubusercontent.com/110463038/184387185-f602fa3f-5daa-4d18-a7ad-86109c403d3b.png
+https://user-images.githubusercontent.com/110463038/184387190-f32de66b-1903-42d6-b084-ab541ef4295a.png
+https://user-images.githubusercontent.com/110463038/184387194-557b441c-afe6-4290-871d-f21844d8a734.png
+https://user-images.githubusercontent.com/110463038/184387195-3c4e4efd-d668-42da-a26f-4ddc65ecb48c.png
+https://user-images.githubusercontent.com/110463038/184387198-a66e92ed-7636-4893-ba99-221303df6457.png
+https://user-images.githubusercontent.com/110463038/184387200-7318034f-159f-4350-93e7-4da224261f9a.png
+
+10) กด Install และรอ Download ให้เสร็จ จากนั้นกด Finish
+https://user-images.githubusercontent.com/110463038/184387205-4d101bb6-8540-47a3-8ea5-87c6cd053c62.png
+https://user-images.githubusercontent.com/110463038/184387207-db6f6fa3-3977-436e-b353-d7970a5d4eca.png
+
+11) ทำการติดตั้งเสร็จเรียบร้อย
+https://user-images.githubusercontent.com/110463038/184387209-356d699c-a51b-4f93-9583-36548ab9652a.png
 
 
 
