@@ -43,7 +43,7 @@ Development Framework
 
 1) เข้าไปที่หน้าเว็บของ flutter จากนั้นคลิกที่ Get started
 
-![1](https://user-images.githubusercontent.com/110655480/184370265-cd1f2a3f-f07c-488f-b23e-6acdab539807.jpg)
+(https://user-images.githubusercontent.com/110655480/184370265-cd1f2a3f-f07c-488f-b23e-6acdab539807.jpg)
 
 2) จากนั้นคลิกเลือกระบบปฏิบัติการที่เราใช้ซึ่งผมใช้ Windows
 
