@@ -6,27 +6,27 @@ Source Code depository หรือ Source Code Control
 1) ไปที่ https://github.com  กด Sign up หรือพิมพ์ email ที่จะสมัครลงในกล่องข้อความสีขาว
 
 
-https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159-a784-d19f3523dfe0.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159-a784-d19f3523dfe0.png
 
 2) พิมพ์ email ที่จะใช้สมัคร ลงในกล่องข้อความแล้วกด Continue
 
-https://user-images.githubusercontent.com/110463038/184383732-9c37895e-067c-4f24-888f-189156595167.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383732-9c37895e-067c-4f24-888f-189156595167.png
 
 3) ตั้งรหัสผ่านแล้วกด Continue
 
-https://user-images.githubusercontent.com/110463038/184383812-2ec12fbf-fd8e-4198-8284-9adc994f4ef3.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383812-2ec12fbf-fd8e-4198-8284-9adc994f4ef3.png
 
 4) ทำการตั้ง username แล้วกด Continue
 
-https://user-images.githubusercontent.com/110463038/184383817-d74bd9da-fcd4-4bf5-ae64-032ecd437244.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383817-d74bd9da-fcd4-4bf5-ae64-032ecd437244.png
 
 5) ถ้าคุณต้องการรับข่าวสารต่างๆทาง email ให้พิมพ์ y แต่ถ้าไม่พิมพ์ n 
 
-https://user-images.githubusercontent.com/110463038/184383849-fc2d9799-3ee4-4873-8b89-1680acd45580.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383849-fc2d9799-3ee4-4873-8b89-1680acd45580.png
 
 6) ทำการยืนยันตัวตนโดยให้เลือกรูปตามคำสั่ง
 
-https://user-images.githubusercontent.com/110463038/184383873-0baa9c2a-b587-4ac3-8dc2-9df21d016ad9.png
+.. image:: https://user-images.githubusercontent.com/110463038/184383873-0baa9c2a-b587-4ac3-8dc2-9df21d016ad9.png
 
 7) เมื่อทำการเลือกรูปเสร็จแล้วกด Create account
 
