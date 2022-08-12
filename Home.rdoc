@@ -1,6 +1,6 @@
-=== Source Code depository หรือ Source Code Control
+= Source Code depository หรือ Source Code Control
 
-การสมัคร Github
+== การสมัคร Github
 
 1) ไปที่ https://github.com  กด Sign up หรือพิมพ์ email ที่จะสมัครลงในกล่องข้อความสีขาว
 
