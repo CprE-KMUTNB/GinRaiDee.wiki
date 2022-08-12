@@ -12,7 +12,7 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 2) พิมพ์ email ที่จะใช้สมัคร ลงในกล่องข้อความแล้วกด Continue
-
+![รูปภาพ2](https://user-images.githubusercontent.com/110463038/184383732-9c37895e-067c-4f24-888f-189156595167.png)
 
 
 
@@ -26,6 +26,7 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 3) ตั้งรหัสผ่านแล้วกด Continue
+![รูปภาพ3](https://user-images.githubusercontent.com/110463038/184383812-2ec12fbf-fd8e-4198-8284-9adc994f4ef3.png)
 
 
 
@@ -35,6 +36,7 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 4) ทำการตั้ง username แล้วกด Continue
+![รูปภาพ5](https://user-images.githubusercontent.com/110463038/184383817-d74bd9da-fcd4-4bf5-ae64-032ecd437244.png)
 
 
 
@@ -44,11 +46,13 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 5) ถ้าคุณต้องการรับข่าวสารต่างๆทาง email ให้พิมพ์ y แต่ถ้าไม่พิมพ์ n 
+![รูปภาพ6](https://user-images.githubusercontent.com/110463038/184383849-fc2d9799-3ee4-4873-8b89-1680acd45580.png)
 
 
 
 
 6) ทำการยืนยันตัวตนโดยให้เลือกรูปตามคำสั่ง
+![รูปภาพ7](https://user-images.githubusercontent.com/110463038/184383873-0baa9c2a-b587-4ac3-8dc2-9df21d016ad9.png)
 
 
 
@@ -58,8 +62,10 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 7) เมื่อทำการเลือกรูปเสร็จแล้วกด Create account
+![รูปภาพ8](https://user-images.githubusercontent.com/110463038/184383883-64a99175-6b26-4533-bf99-f6258974a40b.png)
 
 
+![รูปภาพ9](https://user-images.githubusercontent.com/110463038/184383899-f8fd0847-f6f8-42d1-b73c-bc0e53bf48b3.png)
 
 
 
@@ -67,6 +73,7 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 8) ไปดู code ที่ส่งไปให้ใน email ที่สมัครไว้เพื่อยืนยันตัวตน
+![รูปภาพ10](https://user-images.githubusercontent.com/110463038/184383917-a86bc473-e2f7-4067-bfcf-e1e389100084.png)
 
 
 
@@ -74,6 +81,7 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 9) จำโค้ดที่ไปดูใน email แล้วนำไปกรอก
+![รูปภาพ11](https://user-images.githubusercontent.com/110463038/184383943-0f88859d-1f16-4d79-be73-b79c1aac96a6.png)
 
 
 
@@ -83,6 +91,7 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 10) เลือกข้อมูลตามหัวข้อ แล้วกด continue
+![รูปภาพ12](https://user-images.githubusercontent.com/110463038/184383951-7271c754-476d-442c-a851-04c874da042a.png)
 
 
 
@@ -105,6 +114,10 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 
+![รูปภาพ13](https://user-images.githubusercontent.com/110463038/184383993-1d1736f9-fad4-4f0a-b4be-35be19e0f21c.png)
+![รูปภาพ14](https://user-images.githubusercontent.com/110463038/184384000-8008dc83-0205-422c-ba57-c8574ace8959.png)
+![รูปภาพ15](https://user-images.githubusercontent.com/110463038/184384005-d22b2aa6-8a5f-4d7a-b154-ed26365234dd.png)
+![รูปภาพ16](https://user-images.githubusercontent.com/110463038/184384017-f781b187-9f89-474e-b621-3fb959a3a44e.png)
 
 
 12) เลือก Continue for free
