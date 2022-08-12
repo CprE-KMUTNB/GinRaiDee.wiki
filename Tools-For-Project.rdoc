@@ -58,7 +58,7 @@ https://user-images.githubusercontent.com/110463038/184385660-01bac1e1-9daa-4be7
 
 
 
-การติดตั้ง Git
+== การติดตั้ง Git
 
 1) ไปที่ https://git-scm.com/ แล้วกด Download 
 
@@ -119,9 +119,9 @@ https://user-images.githubusercontent.com/110463038/184387209-356d699c-a51b-4f93
 
 
 
-Cloud for App Deployment
+= Cloud for App Deployment
 
-สมัคร Heroku
+== สมัคร Heroku
 
 1) คลิกที่ Sign up
 
@@ -137,9 +137,9 @@ https://user-images.githubusercontent.com/110655480/184396494-275a4208-9dbb-410e
 
 
 
-Development Framework
+= Development Framework
 
-ติดตั้ง flutter (frontend framework) 
+== ติดตั้ง flutter (frontend framework) 
 
 1) เข้าไปที่หน้าเว็บของ flutter จากนั้นคลิกที่ Get started
 
@@ -174,7 +174,7 @@ https://user-images.githubusercontent.com/110655480/184370816-ed96a3d5-6249-43ed
 https://user-images.githubusercontent.com/110655480/184370860-bbe1ee7d-d85b-4068-a12b-972bd000fa7c.jpg
 
 
-ติดตั้ง Django (backend framework)
+== ติดตั้ง Django (backend framework)
 
 1) พิมพ์คำสั่ง pip install Django==4.1  ลงไปใน Command prompt (ต้องเคยติดตั้ง python ไว้แล้ว)
 
@@ -200,9 +200,9 @@ https://user-images.githubusercontent.com/110655480/184371245-c75e869f-dded-428b
 
 https://user-images.githubusercontent.com/110655480/184371304-876194b0-3bb9-4b94-8ead-a9d99694c909.jpg
 
-Software Tools and Library
+= Software Tools and Library
 
-ติดตั้ง Android Studio และเครื่องมือต่างๆ
+== ติดตั้ง Android Studio และเครื่องมือต่างๆ
 
 1) เข้าไปที่หน้าเว็บ developer.android แล้วคลิก Download
 
@@ -244,7 +244,7 @@ https://user-images.githubusercontent.com/110655480/184395209-9af70daa-94d2-4e57
 
 https://user-images.githubusercontent.com/110655480/184395249-c0e34840-e683-478e-a022-c08676760358.jpg
 
-Database (MySQL)
+== Database (MySQL)
 
 1) เปิดหน้าเว็บ MySQL ขึ้นมาแล้วคลิก “DOWNLOADS”
 
@@ -282,7 +282,7 @@ https://user-images.githubusercontent.com/110655480/184395484-4a67ec0a-3858-47b7
 
 https://user-images.githubusercontent.com/110655480/184395516-064c9a97-2cb2-4aa7-b7b5-28a5ab10a4f1.jpg
 
-ดาวน์โหลด และ ติดตั้ง Visual Studio Code
+== ดาวน์โหลด และ ติดตั้ง Visual Studio Code
 
 1) เปิดหน้าเว็บ Visual Studio Code แล้วคลิก Download for Windows
 
