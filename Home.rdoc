@@ -100,6 +100,13 @@ https://user-images.githubusercontent.com/110655480/184371245-c75e869f-dded-428b
 
 https://user-images.githubusercontent.com/110655480/184371304-876194b0-3bb9-4b94-8ead-a9d99694c909.jpg
 
+Software Tools and Library
+
+ติดตั้ง Android Studio และเครื่องมือต่างๆ
+
+1) เข้าไปที่หน้าเว็บ developer.android แล้วคลิก Download
+
+
 
 
 
