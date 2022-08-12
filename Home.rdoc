@@ -47,57 +47,58 @@ https://user-images.githubusercontent.com/110655480/184370265-cd1f2a3f-f07c-488f
 
 2) จากนั้นคลิกเลือกระบบปฏิบัติการที่เราใช้ซึ่งผมใช้ Windows
 
-![2](https://user-images.githubusercontent.com/110655480/184370343-33454893-7fe7-46c3-b596-4bba50ea1054.jpg)
+https://user-images.githubusercontent.com/110655480/184370343-33454893-7fe7-46c3-b596-4bba50ea1054.jpg
 
 3) จากนั้นให้ทำตามขั้นตอนตามที่ทางเว็บให้มา
 
-![3](https://user-images.githubusercontent.com/110655480/184370380-2d2322a3-21b9-45a4-9ac3-ed056fcfdd8d.jpg)
+https://user-images.githubusercontent.com/110655480/184370380-2d2322a3-21b9-45a4-9ac3-ed056fcfdd8d.jpg
 
 4) เมื่อทำตามขั้นตอนแล้วให้เปิด Command Prompt ขึ้นมาแล้วพิมพ์คำสั่ง flutter doctor เพื่อทำการเช็คว่าเครื่องเราพร้อมที่จะใช้งาน flutter แล้วหรือยัง จากรูปให้เราติดตั้ง program เพิ่มเติมตามที่เราจะใช้งานซึ่งผมจะใช้ทำ mobile application ก็ต้องติดตั้งพวก android tool ให้หมดในส่วนอื่นไม่ติดตั้งก็ไม่เป็นไร
 
-![Screenshot 2022-08-12 204648](https://user-images.githubusercontent.com/110655480/184370472-d1cf3afd-d2fa-4d72-9cf5-3992ec15a9ca.jpg)
+https://user-images.githubusercontent.com/110655480/184370472-d1cf3afd-d2fa-4d72-9cf5-3992ec15a9ca.jpg
 
 5) หลังจากติดตั้งเครื่องมือที่ต้องใช้หมดแล้วให้ลองสร้าง project flutter ขึ้นมาโดยไปที่ folder ที่เราจะสร้าง project 
 
-![Screenshot 2022-08-12 204705](https://user-images.githubusercontent.com/110655480/184370519-d77538a9-04e2-4d57-af8b-efc29d455dd5.jpg)
+https://user-images.githubusercontent.com/110655480/184370519-d77538a9-04e2-4d57-af8b-efc29d455dd5.jpg
 
 6) จากนั้นพิมพ์ cmd ตรง path ของ folder แล้ว enter
-![Screenshot 2022-08-12 204717](https://user-images.githubusercontent.com/110655480/184370582-5f8571cf-4aab-43b4-afa0-45410e69de13.jpg)
+
+https://user-images.githubusercontent.com/110655480/184370582-5f8571cf-4aab-43b4-afa0-45410e69de13.jpg
 
 7) จากนั้นให้พิมพ์ flutter create ตามด้วยชื่อ project ที่จะสร้างแล้ว enter
 
-![Screenshot 2022-08-12 204729](https://user-images.githubusercontent.com/110655480/184370816-ed96a3d5-6249-43ed-961e-ee5210d3ccff.jpg)
+https://user-images.githubusercontent.com/110655480/184370816-ed96a3d5-6249-43ed-961e-ee5210d3ccff.jpg
 
 8) ถ้าติดตั้งทุกอย่างถูกต้องเมื่อรันคำสั่งจะสร้าง project ขึ้นมาให้เราพร้อมพัฒนาในขั้นตอนถัดไป
 
-![Screenshot 2022-08-12 204743](https://user-images.githubusercontent.com/110655480/184370860-bbe1ee7d-d85b-4068-a12b-972bd000fa7c.jpg)
+https://user-images.githubusercontent.com/110655480/184370860-bbe1ee7d-d85b-4068-a12b-972bd000fa7c.jpg
 
 
 ติดตั้ง Django (backend framework)
 
 1) พิมพ์คำสั่ง pip install Django==4.1  ลงไปใน Command prompt (ต้องเคยติดตั้ง python ไว้แล้ว)
 
-![Screenshot 2022-08-12 204837](https://user-images.githubusercontent.com/110655480/184370958-64535328-e765-4e24-94da-10bc148674f9.jpg)
+https://user-images.githubusercontent.com/110655480/184370958-64535328-e765-4e24-94da-10bc148674f9.jpg
 
 2) ติดตั้งเสร็จ Command prompt จะแสดงข้อมูลขึ้นมา
 
-![Screenshot 2022-08-12 204853](https://user-images.githubusercontent.com/110655480/184371100-cf475a0f-37c0-4ff9-b8d5-77a45c195ea5.jpg)
+https://user-images.githubusercontent.com/110655480/184371100-cf475a0f-37c0-4ff9-b8d5-77a45c195ea5.jpg
 
 3) หลังจากติดตั้งแล้วให้ลองสร้าง project django ขึ้นมาโดยไปที่ folder ที่เราจะสร้าง project 
 
-![Screenshot 2022-08-12 204904](https://user-images.githubusercontent.com/110655480/184371148-2432935c-f1c9-4245-aa58-9c072314c742.jpg)
+https://user-images.githubusercontent.com/110655480/184371148-2432935c-f1c9-4245-aa58-9c072314c742.jpg
 
 4) จากนั้นพิมพ์ cmd ตรง path ของ folder แล้ว enter
 
-![Screenshot 2022-08-12 204913](https://user-images.githubusercontent.com/110655480/184371189-02afb32c-d878-4078-9dd8-5e36402f2722.jpg)
+https://user-images.githubusercontent.com/110655480/184371189-02afb32c-d878-4078-9dd8-5e36402f2722.jpg
 
 5) จากนั้นให้พิมพ์ django-admin startproject ตามด้วยชื่อ project ที่จะสร้างแล้ว enter
 
-![Screenshot 2022-08-12 204924](https://user-images.githubusercontent.com/110655480/184371245-c75e869f-dded-428b-9f88-de3f1ce6d2ea.jpg)
+https://user-images.githubusercontent.com/110655480/184371245-c75e869f-dded-428b-9f88-de3f1ce6d2ea.jpg
 
 6) เมื่อรันคำสั่งจะสร้าง project ขึ้นมาให้เราพร้อมพัฒนาในขั้นตอนถัดไป
 
-![Screenshot 2022-08-12 204936](https://user-images.githubusercontent.com/110655480/184371304-876194b0-3bb9-4b94-8ead-a9d99694c909.jpg)
+https://user-images.githubusercontent.com/110655480/184371304-876194b0-3bb9-4b94-8ead-a9d99694c909.jpg
 
 
 
