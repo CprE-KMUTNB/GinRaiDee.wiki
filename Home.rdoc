@@ -3,7 +3,7 @@ Source Code depository หรือ Source Code Control
 การสมัคร github
 
 1) ไปที่ https://github.com/  กด Sign up หรือพิมพ์ email ที่จะสมัครลงในกล่องข้อความสีขาว
-https://www.picz.in.th/image/ruupphaaph1.Xrvget
+
 
 
 
