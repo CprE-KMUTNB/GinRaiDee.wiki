@@ -3,8 +3,10 @@ Source Code depository หรือ Source Code Control
 การสมัคร github
 
 1)เปิดเว็บ github ขึ้นมาจากนั้นให้คลิกที่ Sign up
-![](https://www.techtalkthai.com/wp-content/uploads/2022/02/flutter-banner-600x295.png)
+
 2)
+![picture2](https://user-images.githubusercontent.com/110655480/184365987-b4b4a758-84c7-43fc-a77e-6962745d2c42.jpg)
+
 
 
 
