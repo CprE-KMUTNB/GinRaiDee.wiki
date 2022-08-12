@@ -119,23 +119,21 @@ https://user-images.githubusercontent.com/110463038/184387209-356d699c-a51b-4f93
 
 
 
+Cloud for App Deployment
 
+สมัคร Heroku
 
+1) คลิกที่ Sign up
 
+https://user-images.githubusercontent.com/110655480/184396479-d8c62fe7-a6c9-4236-9137-fe2df103648c.jpg
 
+2) กรอกข้อมูลให้หมด
 
+https://user-images.githubusercontent.com/110655480/184396485-e66f33f5-1937-47eb-9146-67ba6d30ca4d.jpg
 
+3) เมื่อสมัครเสร็จก็จะแสดงหน้านี้ขึ้นมาให้พร้อมใช้งาน
 
-
-
-
-
-
-
-
-
-
-
+https://user-images.githubusercontent.com/110655480/184396494-275a4208-9dbb-410e-b20c-8b41f9eddc5e.jpg
 
 
 
