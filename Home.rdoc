@@ -12,7 +12,7 @@ https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159
 
 
 2) พิมพ์ email ที่จะใช้สมัคร ลงในกล่องข้อความแล้วกด Continue
-![รูปภาพ2](https://user-images.githubusercontent.com/110463038/184383732-9c37895e-067c-4f24-888f-189156595167.png)
+(https://user-images.githubusercontent.com/110463038/184383732-9c37895e-067c-4f24-888f-189156595167.png)
 
 
 
