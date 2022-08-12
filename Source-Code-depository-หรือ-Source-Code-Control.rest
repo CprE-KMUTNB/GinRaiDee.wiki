@@ -1,7 +1,8 @@
 Source Code depository หรือ Source Code Control
-***
+****
 
-การสมัคร Github
+**การสมัคร Github**
+
 
 1) ไปที่ https://github.com  กด Sign up หรือพิมพ์ email ที่จะสมัครลงในกล่องข้อความสีขาว
 
@@ -121,6 +122,7 @@ https://user-images.githubusercontent.com/110463038/184387209-356d699c-a51b-4f93
 
 
 Cloud for App Deployment
+****
 
 สมัคร Heroku
 
