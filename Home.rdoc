@@ -1,4 +1,4 @@
-((*Source Code depository หรือ Source Code Control*))
+Source Code depository หรือ Source Code Control
 
 การสมัคร Github
 
@@ -58,7 +58,7 @@ https://user-images.githubusercontent.com/110463038/184385660-01bac1e1-9daa-4be7
 
 
 
-== == ((*การติดตั้ง Git*))
+การติดตั้ง Git
 
 1) ไปที่ https://git-scm.com/ แล้วกด Download 
 
@@ -80,7 +80,7 @@ https://user-images.githubusercontent.com/110463038/184387163-924b05ad-7966-484f
 
 https://user-images.githubusercontent.com/110463038/184387168-1093a306-3750-467a-8529-645eff3feaca.png
 
-6) กด Next
+6) กด Next 
 
 https://user-images.githubusercontent.com/110463038/184387171-58efb938-22df-4798-b804-51b7115f3891.png
 
@@ -89,12 +89,12 @@ https://user-images.githubusercontent.com/110463038/184387171-58efb938-22df-4798
 
 https://user-images.githubusercontent.com/110463038/184387172-5de44f1f-5390-4105-84a4-019999537dea.png
 
-8) เลือก Default Eiditor แล้วกด Next
+8) เลือก Use Visual Studio Code as Git's default eiditor แล้วกด Next
 
 https://user-images.githubusercontent.com/110463038/184387175-1299aa5d-b60d-4e37-b052-5d9af9729988.png
 https://user-images.githubusercontent.com/110463038/184387176-504f7fcd-d8cb-40bd-8066-76568d91ba3e.png
 
-9) กด Next
+9) เลือกหัวข้อ Let Git decide แล้วกด Next
 
 https://user-images.githubusercontent.com/110463038/184387178-a3ff9c51-e69f-4da4-ab9b-f5cb0027d927.png
 
