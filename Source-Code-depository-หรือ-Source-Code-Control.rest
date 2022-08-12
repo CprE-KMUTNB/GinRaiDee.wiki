@@ -5,6 +5,7 @@ Source Code depository หรือ Source Code Control
 =====
 1) ไปที่ https://github.com  กด Sign up หรือพิมพ์ email ที่จะสมัครลงในกล่องข้อความสีขาว
 
+
 https://user-images.githubusercontent.com/110463038/184383112-06241854-bbc7-4159-a784-d19f3523dfe0.png
 
 2) พิมพ์ email ที่จะใช้สมัคร ลงในกล่องข้อความแล้วกด Continue
