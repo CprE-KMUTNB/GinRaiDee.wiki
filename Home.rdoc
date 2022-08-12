@@ -74,7 +74,7 @@ https://user-images.githubusercontent.com/110463038/184383883-64a99175-6b26-4533
 
 8) ไปดู code ที่ส่งไปให้ใน email ที่สมัครไว้เพื่อยืนยันตัวตน
 https://user-images.githubusercontent.com/110463038/184383899-f8fd0847-f6f8-42d1-b73c-bc0e53bf48b3.png
-https://user-images.githubusercontent.com/110463038/184383917-a86bc473-e2f7-4067-bfcf-e1e389100084.png
+
 
 
 
@@ -82,7 +82,8 @@ https://user-images.githubusercontent.com/110463038/184383917-a86bc473-e2f7-4067
 
 
 9) จำโค้ดที่ไปดูใน email แล้วนำไปกรอก
-https://user-images.githubusercontent.com/110463038/184383943-0f88859d-1f16-4d79-be73-b79c1aac96a6.png
+https://user-images.githubusercontent.com/110463038/184383917-a86bc473-e2f7-4067-bfcf-e1e389100084.png
+
 
 
 
@@ -92,24 +93,10 @@ https://user-images.githubusercontent.com/110463038/184383943-0f88859d-1f16-4d79
 
 
 10) เลือกข้อมูลตามหัวข้อ แล้วกด continue
-https://user-images.githubusercontent.com/110463038/184383951-7271c754-476d-442c-a851-04c874da042a.png
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+https://user-images.githubusercontent.com/110463038/184383943-0f88859d-1f16-4d79-be73-b79c1aac96a6.png
 
 11) กด continue
-
+https://user-images.githubusercontent.com/110463038/184383951-7271c754-476d-442c-a851-04c874da042a.png
 
 
 
