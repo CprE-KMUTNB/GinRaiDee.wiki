@@ -178,8 +178,13 @@ https://user-images.githubusercontent.com/110463038/184479223-3635e5a8-b172-4da6
 
 https://user-images.githubusercontent.com/110463038/184479224-89ed187a-7d65-4d8b-8d9e-f5b91a3599fa.png
 
-15) เสร็จเรียบร้อย
+15) เมื่อมีการเปลี่ยนแปลง มีการขึ้นเตือน กด Pull origin
 
+https://user-images.githubusercontent.com/110463038/184482970-f34c777b-e86b-4138-9579-2f26c13f5492.png
+
+16) เมื่อเปิดก็จะเห็นความเปลี่ยนแปลงที่เพื่อนเปลี่ยนแปลงมา
+
+https://user-images.githubusercontent.com/110463038/184482992-3e3fdbb0-5748-4b09-8fd6-736dff2049f3.png
 
 
 
