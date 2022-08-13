@@ -99,7 +99,7 @@ https://user-images.githubusercontent.com/110463038/184387176-504f7fcd-d8cb-40bd
 
 https://user-images.githubusercontent.com/110463038/184387178-a3ff9c51-e69f-4da4-ab9b-f5cb0027d927.png
 
-10) กด Next ไปเรื่อยๆ 
+10) กด Next ไปเรื่อยๆ ไม่ต้องทำการเลือกอะไรเพิ่มเติม เลือกตามที่โปรแกรมได้ทำการเลือกมาให้แล้ว
 
 https://user-images.githubusercontent.com/110463038/184387182-089a9148-b92b-45f5-9421-79f1b1fa4503.png
 https://user-images.githubusercontent.com/110463038/184387185-f602fa3f-5daa-4d18-a7ad-86109c403d3b.png
