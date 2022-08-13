@@ -118,6 +118,69 @@ https://user-images.githubusercontent.com/110463038/184387207-db6f6fa3-3977-436e
 
 https://user-images.githubusercontent.com/110463038/184387209-356d699c-a51b-4f93-9583-36548ab9652a.png
 
+== การติดตั้ง GitHub Desktop
+
+1) ไปที่ https://desktop.github.com แล้วทำการกด Download
+
+https://user-images.githubusercontent.com/110463038/184479204-8a05bb65-524e-48e4-a03e-8165869e1977.png
+https://user-images.githubusercontent.com/110463038/184479206-5f5a1dcc-7a6f-4fa6-ae0b-5713114d55df.png
+ 
+2) เมื่อ Download เสร็จแล้วให้กดขึ้นมา
+
+https://user-images.githubusercontent.com/110463038/184479208-6921ff0c-4148-4f29-9d7c-5b03c800ab59.png
+
+3) เลือก Sign in to GitHub.com เพื่อเข้าสู่ Github ของเรา
+
+https://user-images.githubusercontent.com/110463038/184479209-3aaa5cc2-4fb4-4356-93f3-31669f4bf01a.png
+
+4) ทำการกรอก Username หรือ Email และ Password Github ของเรา เพื่อเชื่อมต่อ เมื่อกรอกเสร็จแล้วทำการกด Sign in
+
+https://user-images.githubusercontent.com/110463038/184479210-5adf4206-f5bb-44cd-8678-c9267d8ed9f6.png
+
+5) ทาง Github จะทำการส่ง Code ให้เข้าไปดูโค้ดใน Email แล้วนำมากรอก แล้วกด Vertify
+
+https://user-images.githubusercontent.com/110463038/184479211-f1a4e513-ef97-4f93-a5dc-ce3ec6a294de.png
+https://user-images.githubusercontent.com/110463038/184479213-db4d7928-0a94-415a-aa67-5dd83070007f.png
+
+6) กด Open เพื่อเข้าสู่ Github Desktop
+
+https://user-images.githubusercontent.com/110463038/184479214-1e35aa39-b48c-4426-96e4-b159699b9a80.png
+
+7) เลือกใช้ Email ที่เราสมัครไว้ 
+
+https://user-images.githubusercontent.com/110463038/184479215-0075853a-833f-46dd-b688-575bcf721048.png
+
+8) เลือก Repository ที่เราต้องการจะเชื่อมต่อ
+
+https://user-images.githubusercontent.com/110463038/184479216-5722913d-63c5-4d7b-81c8-87dce4dc671b.png
+
+9) เมื่อเลือกแล้วทำการกด Clone…..
+
+https://user-images.githubusercontent.com/110463038/184479217-a79df307-2a4e-446b-81b4-25d142956ab1.png
+
+10) เลือกตำแหน่งที่ต้องการบันทึก แล้วกด Clone
+
+https://user-images.githubusercontent.com/110463038/184479218-ba26accc-8476-42f2-aaac-0374f178d753.png
+
+11) เชื่อมต่อเสร็จแล้ว
+
+https://user-images.githubusercontent.com/110463038/184479219-e678d2d4-7d22-4f7a-9365-d4ea5fed0999.png
+
+12) เมื่อเราทำการเปลี่ยนแปลงโค้ด Github Desktop ก็จะแจ้งเตือนว่ามีการเปลี่ยนแปลง
+
+https://user-images.githubusercontent.com/110463038/184479222-e576e3e7-66a8-41ae-a820-03ec13e9bd97.png
+
+13) ถ้าเราต้องการ Update ลงใน Github ให้ทำการตั้งชื่อการเปลี่ยนแปลงครั้งนั้นแล้วกด Commit to main
+
+https://user-images.githubusercontent.com/110463038/184479223-3635e5a8-b172-4da6-82bd-99ca366f60d1.png
+
+14) กด Push origin
+
+https://user-images.githubusercontent.com/110463038/184479224-89ed187a-7d65-4d8b-8d9e-f5b91a3599fa.png
+
+15) เสร็จเรียบร้อย
+
+
 
 
 = Cloud for App Deployment
